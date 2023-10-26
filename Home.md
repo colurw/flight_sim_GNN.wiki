@@ -84,14 +84,13 @@ stages of training.  This can be replaced with an instance of GeneticNeuralNetwo
 
 ## The Viewer
 
-Combat_viewer.py uses matplotlib to visualise combat between two instances of the
+Combat_viewer.py uses Matplotlib to visualise combat between two instances of the
 fittest pilot, or those from earlier in the lineage.
 
 ## Results
 
 Draw_training_graphs.py uses the winner of each generation's flight data and fitness
-scores to produce graphs that offer insight into the degree of optimisation achieved
-during training. 
+scores to produce graphs that track the evolution of fitness during training. 
 
 ## Adversarial Contest Mode
 
@@ -106,6 +105,3 @@ stable solution, _and_ with an order-of-magnitude increase in the fitness score 
 ![image](https://github.com/colurw/flight_sim_GNN/assets/66322644/6d9c6909-cb41-440a-a351-a38652a61f2d)
 ![image](https://github.com/colurw/flight_sim_GNN/assets/66322644/290fd42a-ad25-4457-8e9d-30b3324926dc)
 ![image](https://github.com/colurw/flight_sim_GNN/assets/66322644/5f9c7f9c-133c-449e-bf6d-b815ca6c99af)
-
-
-
