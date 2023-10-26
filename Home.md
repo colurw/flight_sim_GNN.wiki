@@ -96,7 +96,7 @@ during training.
 
 Training_loop_adversarial.py works similarly to the elite version, except that two separate
 populations are trained simulateously, with each member of a new generation competing 
-against the highest-scoring member of the other population.  This delivers a significant (50%)
-reduction in the number of generations required to converge upon a stable solution, 
+against the highest-scoring member of the other population.  This delivers a significant 
+reduction (50%) in the training time needed to converge upon a stable solution, _and_
 with an order-of-magnitude increase in the fitness score at that point.  See 
 /training graphs/Figure_4.png for more details.
